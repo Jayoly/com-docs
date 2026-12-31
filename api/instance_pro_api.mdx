@@ -22,7 +22,10 @@ headers = {"Authorization": "填写您的token"}
 ## 创建实例
 
 POST `/api/v1/dev/instance/pro/create`
+
+<Note>
 子账号调用时需要在资源路径都加上/sub_user，例如 `/api/v1/dev/sub_user/instance/pro/create`
+</Note>
 
 请求Body示例：
 
@@ -356,7 +359,7 @@ POST `/api/v1/dev/instance/pro/image/private/list`
 | 3090-48G    | 通用型         | v-48g-350w    |
 | 5090-32G    | 性能型         | 5090-p        |
 | 4090D       | 通用型         | 4090D         |
-| PRO5000-72G | RTX PRO 5000  | pro5000       |
+| PRO5000-72G | 通用型         | pro5000       |
 
 2.公共基础镜像UUID
 
