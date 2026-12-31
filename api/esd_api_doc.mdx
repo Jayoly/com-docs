@@ -30,6 +30,10 @@ headers = {"Authorization": "token"}
 
 POST `/api/v1/dev/image/private/list`
 
+<Note>
+子账号调用时需要在资源路径都加上/sub_user，例如 `/api/v1/dev/sub_user/image/private/list`
+</Note>
+
 Body中放置请求参数，参数详情如下：
 
 | 参数         | 数据类型 | 是否必须 | 备注       |
